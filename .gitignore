@@ -1,0 +1,25 @@
+# Allowlist: ignore everything, then track only our own files.
+/*
+!/.gitignore
+!/HANDOFF.md
+!/config-xpui.ini
+
+!/Extensions/
+/Extensions/*
+!/Extensions/*.js
+
+!/Themes/
+
+!/slt-lyrics-helper/
+/slt-lyrics-helper/*
+!/slt-lyrics-helper/helper.mjs
+!/slt-lyrics-helper/local.slt-lyrics-helper.plist
+
+# Export script only; the cache data (lyrics, raw leveldb) stays out.
+!/slt-cache-backups/
+/slt-cache-backups/*
+!/slt-cache-backups/extract-slt-cache.py
+
+# Never track logs, wherever they end up.
+*.log
+.DS_Store
