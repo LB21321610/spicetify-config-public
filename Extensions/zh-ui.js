@@ -190,6 +190,11 @@
     "Shortcuts": "快捷键", "Show Connection Status": "显示连接状态", "Show Furigana": "显示假名注音",
     "Show Learning Mode": "显示学习模式", "Show Learning Mode to break lines down": "显示学习模式以拆解歌词",
     "Show Romanization": "显示罗马音", "Show Translation Quality Indicator": "显示翻译质量指示",
+    "Translation Size": "翻译字号", "Translation Opacity": "翻译不透明度",
+    "Blur Translations of Other Lines": "模糊非当前行的翻译",
+    "Size of translation lines, as a share of the original lyric size. Original lyrics are not changed.": "翻译行的字号，按原歌词字号的百分比计算。原歌词不变。",
+    "Opacity of translation lines. The same value is used for the current line and for lines already sung or not yet sung.": "翻译行的不透明度。当前行、已唱和未唱的行都用同一个值。",
+    "Blur translation lines that are not being sung, the same way Spicy Lyrics blurs the original lyrics.": "模糊不在演唱的翻译行，效果和 Spicy Lyrics 模糊原歌词相同。",
     "Show changelog": "显示更新日志", "Show no translation under this line": "这一行下方不显示翻译",
     "Show or hide": "显示或隐藏",
     "Show the \"Lyrics already in ...\" pop-up when a song is skipped because it is already in the language you translate to.": "歌曲因已是目标语言而被跳过时，显示“歌词已是……”弹窗。",
@@ -404,7 +409,8 @@
     [/^Lyrics already in (.+)$/, "歌词已是$1"],
     [/^Translated to (.+)$/, "已翻译成$1"],
     [/^Not showing: Background is set to (.+)\. Switch it to Dynamic \(Kawarp\) to use this\.$/, "未显示：背景设为“$1”。切换到“动态（Kawarp）”才能使用。"],
-    [/^Found transliterations for (\d+) line\(s\)$/, "找到 $1 行音译"]
+    [/^Found transliterations for (\d+) line\(s\)$/, "找到 $1 行音译"],
+    [/^(\d+)% \(default\)$/, "$1%（默认）"]
   ];
 
   const DICT = new Map();
