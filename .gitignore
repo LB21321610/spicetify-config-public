@@ -1,7 +1,7 @@
 # Allowlist: ignore everything, then track only our own files.
 /*
 !/.gitignore
-!/HANDOFF.md
+!/README.md
 !/config-xpui.ini
 
 !/Extensions/
