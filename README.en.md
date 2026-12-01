@@ -109,3 +109,21 @@ It only reads the `.ldb` and `.log` files in that folder and never modifies them
 
 > [!WARNING]
 > The exported file contains lyrics and translations, so don't share it publicly.
+
+## 🙏 Thanks
+
+- [Spotify](https://www.spotify.com), where all of this starts. Nothing to tinker with without it.
+- [Spicetify](https://github.com/spicetify/cli), which makes the Spotify client hackable. Everything here is built on top of it.
+- [Spicy Lyrics](https://github.com/Spikerko/spicy-lyrics), for the word-by-word scrolling lyrics.
+- [Spicy Lyric Translator](https://github.com/7xeh/SpicyLyricTranslator) by 7xeh, the base for my lyric translations. I only tweaked it.
+- The Mirage theme, for looking good.
+- Claude and [Claude Code](https://github.com/anthropics/claude-code), for helping me chase down a lot of bugs. A good part of the code here, and this README, came out of working together. ❤️
+
+## 📜 Disclaimer
+
+- This is my personal setup. It isn't affiliated with, endorsed by or supported by Spotify, Spicetify, Spicy Lyrics, Spicy Lyric Translator, Mirage or Anthropic.
+- Spotify is a trademark of Spotify AB. Other names belong to their respective owners.
+- Modifying the Spotify client with Spicetify may go against Spotify's Terms of Use. Decide for yourself whether to use it.
+- The code is provided as is, with no guarantee that it works and no responsibility for what happens when you use it, including account problems or data loss.
+- The lyrics helper needs your own Spicy Lyrics API key. Please follow the Spicy Lyrics API terms.
+- Lyrics and translations belong to their original rights holders. Keep exported caches for your own use.

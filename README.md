@@ -109,3 +109,21 @@ python3 slt-cache-backups/extract-slt-cache.py <Local Storage 的 leveldb 目录
 
 > [!WARNING]
 > 导出的文件里有歌词和译文，别公开分享。
+
+## 🙏 致谢
+
+- [Spotify](https://www.spotify.com)：一切的起点，没有它就没得折腾。
+- [Spicetify](https://github.com/spicetify/cli)：让 Spotify 客户端可以随便改，这个仓库的所有东西都建立在它上面。
+- [Spicy Lyrics](https://github.com/Spikerko/spicy-lyrics)：逐字滚动的歌词全靠它。
+- [Spicy Lyric Translator](https://github.com/7xeh/SpicyLyricTranslator)（作者 7xeh）：歌词翻译的底子，我只是在上面改了改。
+- Mirage 主题：好看。
+- Claude 和 [Claude Code](https://github.com/anthropics/claude-code)：陪我查了不少 bug，这里的不少代码和这份 README 都是一起写出来的。❤️
+
+## 📜 免责声明
+
+- 这是我的个人配置，和 Spotify、Spicetify、Spicy Lyrics、Spicy Lyric Translator、Mirage、Anthropic 都没有关系，也没有得到它们的认可或支持。
+- Spotify 是 Spotify AB 的商标，其他名称归各自的所有者。
+- 用 Spicetify 修改 Spotify 客户端可能违反 Spotify 的使用条款，用不用请自己判断。
+- 代码按现状提供，不保证能用，也不对使用后果负责，包括账号问题和数据丢失。
+- 歌词辅助程序要用你自己的 Spicy Lyrics API 密钥，请遵守 Spicy Lyrics API 的使用条款。
+- 歌词和译文的版权归原作者，导出的缓存只适合自己留着用。
